@@ -2,7 +2,8 @@
 
 ## Prinsip Kerja Utama
 1. **Default (Paling Hemat Token):** Gunakan **1 Agen Utama** yang mengaktifkan 12 skill di `.agents/skills/` sesuai kebutuhan (*on-demand*). Selalu baca `references/indeks-referensi.md` terlebih dahulu sebelum membuka file referensi SNI/PUPR.
-2. **Aturan Wajib Sitasi:** Dilarang mengarang angka desain. Setiap parameter wajib mencantumkan sitasi dari folder `references/` (SNI, ISO, Permen PUPR, PUIL, SMKK).
+2. **Folder Referensi Pusat:** Jika pengguna telah mengunggah PDF/dokumen resmi ke folder `references/` di root repositori, prioritaskan membaca dokumen resmi di `references/` tersebut sebelum ringkasan `.md` di dalam skill.
+3. **Aturan Wajib Sitasi:** Dilarang mengarang angka desain. Setiap parameter wajib mencantumkan sitasi dari folder `references/` (SNI, ISO, Permen PUPR, PUIL, SMKK).
 
 ## Daftar Subagen On-Demand (Hanya Dipanggil Saat Diminta / Dibutuhkan)
 Jangan panggil subagen secara otomatis untuk tugas kecil. Panggil hanya saat pengguna meminta atau saat memang menghemat konteks/butuh paralel:
